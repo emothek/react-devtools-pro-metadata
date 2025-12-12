@@ -1,0 +1,10 @@
+OVERVIEW.md
+SETUP_GUIDE.md
+QUICK_START.md
+dist
+.vscode
+node_modules
+.env
+.DS_Store
+.idea
+*.log

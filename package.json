@@ -1,0 +1,91 @@
+{
+  "name": "react-devtools-metadata",
+  "version": "1.0.0",
+  "description": "Comprehensive React component metadata injection with performance tracking, source location, props, and more",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./babel": {
+      "require": "./dist/babel-plugin.js",
+      "import": "./dist/babel-plugin.mjs",
+      "types": "./dist/babel-plugin.d.ts"
+    },
+    "./vite": {
+      "require": "./dist/vite-plugin.js",
+      "import": "./dist/vite-plugin.mjs",
+      "types": "./dist/vite-plugin.d.ts"
+    },
+    "./webpack": {
+      "require": "./dist/webpack-loader.js",
+      "import": "./dist/webpack-loader.mjs",
+      "types": "./dist/webpack-loader.d.ts"
+    },
+    "./runtime": {
+      "require": "./dist/runtime.js",
+      "import": "./dist/runtime.mjs",
+      "types": "./dist/runtime.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "babel-plugin",
+    "vite-plugin",
+    "webpack-loader",
+    "devtools",
+    "component-metadata",
+    "performance",
+    "debugging",
+    "source-maps"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/react-devtools-metadata.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/react-devtools-metadata/issues"
+  },
+  "homepage": "https://github.com/yourusername/react-devtools-metadata#readme",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "dependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/template": "^7.22.0",
+    "@babel/traverse": "^7.23.0",
+    "@babel/types": "^7.23.0",
+    "@rollup/rollup-darwin-arm64": "^4.53.3",
+    "magic-string": "^0.30.0",
+    "source-map": "^0.7.4"
+  },
+  "devDependencies": {
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@types/babel__core": "^7.20.5",
+    "@types/node": "^20.10.0",
+    "jest": "^29.7.0",
+    "rollup": "^4.6.1",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
